@@ -1,0 +1,1 @@
+PENDING: Replace this file with output from ./ShellScripts/sysinfo.sh on your Linux system. Do not submit this placeholder as command evidence.

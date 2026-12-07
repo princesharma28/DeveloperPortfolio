@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Prince Sharma's B.Tech CSE learning portfolio, projects, skills, and roadmap.">
+  <title>Prince Sharma — Developer Portfolio</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { color-scheme: light; --navy: #1f4e79; --blue: #2e75b6; --ink: #2c2c2c; --line: #d0d8e4; --pale: #f7faff; }
+    body { font-family: Arial, sans-serif; color: var(--ink); line-height: 1.7; max-width: 900px; margin: 42px auto; padding: 0 24px; }
+    header { border-bottom: 4px solid var(--navy); padding-bottom: 20px; margin-bottom: 34px; }
+    h1 { color: var(--navy); font-size: clamp(1.8rem, 5vw, 2.4rem); margin-bottom: 6px; }
+    h2 { color: var(--blue); font-size: 1.25rem; margin: 32px 0 14px; padding-left: 12px; border-left: 5px solid var(--blue); }
+    h3 { color: var(--navy); margin-bottom: 8px; }
+    p { margin: 7px 0; }
+    .badges { margin-top: 12px; }
+    .badge { display: inline-block; background: var(--navy); color: #fff; padding: 4px 13px; border-radius: 16px; font-size: .85rem; margin: 4px 4px 4px 0; }
+    .card { border: 1px solid var(--line); border-radius: 8px; padding: 18px 20px; margin: 12px 0; background: var(--pale); }
+    table { width: 100%; border-collapse: collapse; margin: 14px 0; }
+    th { background: var(--navy); color: #fff; padding: 9px 12px; text-align: left; }
+    td { padding: 9px 12px; border-bottom: 1px solid #e0e8f0; }
+    tr:nth-child(even) td { background: #f0f5fb; }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover, a:focus { text-decoration: underline; }
+    a:focus-visible { outline: 3px solid #f0a000; outline-offset: 3px; }
+    footer { margin-top: 42px; padding-top: 18px; border-top: 1px solid var(--line); text-align: center; font-size: .85rem; color: #666; }
+    @media (max-width: 600px) { body { margin: 24px auto; padding: 0 16px; } .card { padding: 15px; } table { font-size: .9rem; } th, td { padding: 7px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Hi, I am Prince Sharma</h1>
+    <p>B.Tech CSE Student · K.R. Mangalam University, Gurugram · Batch 2026–2030</p>
+    <p class="badges" aria-label="Current learning areas">
+      <span class="badge">Python</span>
+      <span class="badge">HTML &amp; CSS</span>
+      <span class="badge">Git &amp; GitHub</span>
+      <span class="badge">Linux / Bash</span>
+      <span class="badge">Problem Solving</span>
+    </p>
+  </header>
+
+  <main>
+    <section aria-labelledby="about-heading">
+      <h2 id="about-heading">About Me</h2>
+      <p>I am a B.Tech Computer Science student at K.R. Mangalam University, building my foundations through coursework and hands-on practice. I am especially interested in software and full-stack development. My goal is to grow into a developer who can build useful web applications and contribute to real projects.</p>
+    </section>
+
+    <section aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Featured Projects</h2>
+      <article class="card">
+        <h3>CSE103 Lab — GitHub Collaboration and API Coursework</h3>
+        <p>A coursework repository documenting Git workflows, Python fundamentals, sample JSON data, and Markdown documentation. It is organized into <code>src/</code>, <code>tests/</code>, and <code>docs/</code>.</p>
+        <p><strong>Tech:</strong> Python, Git, GitHub, JSON, Markdown</p>
+        <p><a href="https://github.com/princesharma28/cse103-lab-LAB3">View the CSE103 repository</a></p>
+      </article>
+      <article class="card">
+        <h3>Developer Portfolio and Learning Roadmap</h3>
+        <p>A central place for my repositories, coding-platform progress, and personalized six-semester learning plan.</p>
+        <p><strong>Tech:</strong> Markdown, HTML, CSS, GitHub Pages</p>
+        <p><a href="https://github.com/princesharma28/DeveloperPortfolio">View the portfolio repository</a> · <a href="https://github.com/princesharma28/DeveloperPortfolio/blob/main/Portfolio/learning_roadmap.md">View my learning roadmap</a></p>
+      </article>
+      <article class="card">
+        <h3>freeCodeCamp HTML and CSS Practice</h3>
+        <p>Completed the Cat Photo App workshop and am continuing with the Cafe Menu workshop as I learn HTML and CSS.</p>
+        <p><a href="https://www.freecodecamp.org/princesharma28">View my freeCodeCamp profile</a></p>
+      </article>
+    </section>
+
+    <section aria-labelledby="skills-heading">
+      <h2 id="skills-heading">Technical Skills</h2>
+      <table>
+        <thead><tr><th scope="col">Category</th><th scope="col">Current level / experience</th></tr></thead>
+        <tbody>
+          <tr><td>Programming</td><td>Python — beginner</td></tr>
+          <tr><td>Web</td><td>HTML and CSS — beginner; learning through freeCodeCamp</td></tr>
+          <tr><td>Tools</td><td>Git, GitHub, VS Code, Linux terminal — beginner / coursework practice</td></tr>
+          <tr><td>Concepts</td><td>JSON, Markdown, file systems, introductory REST API coursework</td></tr>
+          <tr><td>Platforms</td><td>HackerRank, LeetCode, freeCodeCamp</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section aria-labelledby="progress-heading">
+      <h2 id="progress-heading">Certifications and Progress</h2>
+      <ul>
+        <li>HackerRank Python (Basic) certificate earned; see my <a href="https://www.hackerrank.com/profile/h2601010079">HackerRank profile</a>.</li>
+        <li>LeetCode: 2 accepted problems to date; see my <a href="https://leetcode.com/u/princesharma28/">LeetCode profile</a>.</li>
+        <li>freeCodeCamp: Cat Photo App completed; Cafe Menu workshop in progress.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="roadmap-heading">
+      <h2 id="roadmap-heading">Learning Roadmap</h2>
+      <p>My six-semester plan builds from programming and web foundations toward a software / full-stack development focus, with project and internship milestones.</p>
+      <p><a href="https://github.com/princesharma28/DeveloperPortfolio/blob/main/Portfolio/learning_roadmap.md">Read the full learning roadmap</a></p>
+    </section>
+
+    <section aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact</h2>
+      <p>GitHub: <a href="https://github.com/princesharma28">github.com/princesharma28</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/prince-sharma-503861270/">Connect with me on LinkedIn</a></p>
+    </section>
+  </main>
+
+  <footer>Built with HTML and CSS · Hosted on GitHub Pages · Updated December 2026</footer>
+</body>
+</html>
+

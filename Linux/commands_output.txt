@@ -1,0 +1,2 @@
+PENDING: This file must contain real output from a Linux terminal.
+Run the four commands listed in Linux/README.md and replace this note before submission.

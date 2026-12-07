@@ -1,0 +1,7 @@
+# API response checks captured 7 December 2026
+GET https://api.github.com/users/princesharma28: 200 OK
+GET https://jsonplaceholder.typicode.com/posts: 200 OK
+GET nonexistent GitHub user endpoint (404 behavior demo): 404 Not Found
+JSONPlaceholder post count: 100
+GitHub profile jq fields: name=Prince Sharma; repos=6; followers=5; joined=2026-08-03T05:46:23Z
+
